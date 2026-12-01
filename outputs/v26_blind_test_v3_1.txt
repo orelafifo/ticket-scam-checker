@@ -1,0 +1,8 @@
+v2.6 on blind_test_v3_1.csv: 40 posts (20 scams, 20 genuine)
+
+Scams caught:     11/20 (55%)
+False alarms:     1/20 (5%)
+Precision:        92%
+F1:               69%
+
+Per-post results: outputs/v26_blind_test_v3_1_predictions.csv
