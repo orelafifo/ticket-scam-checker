@@ -1,5 +1,8 @@
 # Ticket scam checker reference code (code v2.3, 8 Oct 2026)
 
+> **Old snapshot:** this file shows the code as it was at v2.3 (8 Oct 2026). It does not match v2.6,
+> the final v2 code in this repository. It is kept only as a record of the earlier code.
+
 v2.3: rules widened and training data made realistic after the real-world error analysis (33 flags; new: third_party_payment, cheap_wording, screenshot_proof, code_or_access_sale, engagement_bait, vague_listing; hard stops add third_party_payment, code_or_access_sale). evaluate_real.py takes --test for an independent held-out file (template data/heldout_template.csv). build_real_test_set.py builds the 80-row development set. v2.2: platform + link checks (channels.py), multi-select official sellers.
 
 ## channels.py
