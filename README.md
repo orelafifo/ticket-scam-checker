@@ -51,7 +51,23 @@ python stress_test.py       # paraphrase stress test: does each version spot red
 python compare_v25_v26.py   # v2.5 vs v2.6 on blind tests #2 and #3 (development check - NOT a fair test)
 python compare_v25_v26.py --test data/blind4_test_set.csv   # blind test #4, pre-registered, run once
 python checker.py           # the WhatsApp case: v2.5 vs v2.6
+python run_v26_blind_test.py > outputs/v26_blind_test_v3_1.txt   # frozen v2.6 on v3's blind test 1 (40 posts)
 ```
+`run_v26_blind_test.py` loads the frozen v2.6 model from `model/scam_model_v26.joblib`, which is not on
+GitHub (`model/` is ignored). To rebuild it, run `python step2_train_model.py` and copy
+`model/scam_model.joblib` to `model/scam_model_v26.joblib`.
+
+## Results (v2.6, final)
+| Test | Scams caught | False alarms | Precision | F1 |
+|---|---|---|---|---|
+| Blind test #4, v2.6 model (pre-registered, run once) | 12/20 (60%) | 0/20 (0%) | 100% | 75% |
+| Blind test #4, v2.6 as shown in the app (Medium counts as a warning) | 15/20 (75%) | 5/20 (25%) | 75% | 75% |
+| v3's blind test 1, 40 posts v2.6 had never seen | 11/20 (55%) | 1/20 (5%) | 92% | 69% |
+
+Files: `outputs/v25_vs_v26.csv` and `outputs/v25_vs_v26.png` (blind test #4), `outputs/v26_blind_test_v3_1.txt`
+and `outputs/v26_blind_test_v3_1_predictions.csv` (v3's blind test 1). On v3's blind test 1 the warning
+line was a score of 0.4 or a hard stop, with event check and website lookups off, as in blind test #4.
+The comparison with v3 on the same 40 posts is in the v3 repository (`scripts/compare_v26_v3.py`).
 
 ## Files
 | File | Role |
@@ -90,7 +106,7 @@ python checker.py           # the WhatsApp case: v2.5 vs v2.6
   Blind test #3: 14/20 caught, 4/20 false alarms.
 - **v2.6** - AI inside the checker: text normalisation, MiniLM meaning-matcher, spaCy event
   extraction, ensemble uncertainty; "how did you meet the seller" question, price status, safety
-  net, short form, misses log. Results: see outputs/ and the v2.6 notes. Fair test = blind test #4.
+  net, short form, misses log. Results: see "Results (v2.6, final)" above. Fair test = blind test #4.
 
 Limitations: small test sets; most genuine examples were written rather than collected; synthetic
 background data; the 3 new contact flags have no training data yet (weights = expert tier);
