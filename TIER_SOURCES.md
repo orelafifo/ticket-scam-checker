@@ -91,7 +91,7 @@ Genuine fans often sell a little below face value, for example at 80–95% to ge
 
 **Honest limit for the report:** the tiers are a judgement made from these sources. They are not measured statistics. The training data then checks and adjusts them, and blind test #3 checks the result.
 
-## v2.6 additions (12 Nov 2026) - Claude placed these tiers; Orela to confirm or change
+## v2.6 additions (12 Nov 2026) - suggested tiers, not confirmed before v2 was replaced by v3
 | Flag | Plain English | Tier | Suggested sources (verify before citing) |
 |---|---|---|---|
 | stranger_group_chat | Seller is a stranger in a group chat (e.g. joined through an open invite link) | moderate | Real suspected case, uni WhatsApp group (Nov 2026, pseudonymised); Which? 2025 and WCPO 2024 above describe scams spreading through social/group contacts. A UK source naming group-chat ticket scams still needs to be found. |

@@ -85,7 +85,7 @@ The comparison with v3 on the same 40 posts is in the v3 repository (`scripts/co
 | select_v26.py / stress_test.py / compare_v25_v26.py | Evaluation scripts |
 | tests/test_v26.py | Unit tests |
 | PREREGISTRATION_v26.md | What is frozen before blind test #4 |
-| TIER_SOURCES.md | Sources for each red flag's tier (v2.6 additions at the end - to confirm) |
+| TIER_SOURCES.md | Sources for each red flag's tier (v2.6 additions at the end were not confirmed before v2 was replaced) |
 
 ## Data
 | File | Use |
