@@ -3,3 +3,7 @@ __pycache__/
 .env
 model/
 .DS_Store
+
+# Local editor skill links (point into .venv)
+.claude/
+.agents/
