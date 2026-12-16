@@ -1,5 +1,15 @@
 # Ticket Scam Checker (v2.6)
 
+> **This version has been replaced by v3.** The current checker is in
+> [orelafifo/music-ticket-scam-checker](https://github.com/orelafifo/music-ticket-scam-checker).
+> This repository is kept as evidence of the earlier approach and is no longer being developed.
+>
+> **Why the approach changed:** v2 asked the user many questions before it could give a result,
+> which made it slow to use, and its supervised model (no large language model) needed far more
+> real scam examples than were available (about 78 real word-for-word examples). v3 uses a local
+> large language model to read the listing and answer fixed yes/no questions, so only a small
+> scoring model has to be learned from the examples.
+
 Paste a resale ticket listing before you pay. The checker looks at the wording, where it's sold,
 how you met the seller, the seller and the event. It gives a risk level, the red flags it found
 (and how the AI spotted them), and a plain-English explanation.
